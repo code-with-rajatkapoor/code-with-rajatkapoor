@@ -31,6 +31,13 @@ I'm a full-stack developer and BCA student from **Kanpur, India**, building end-
 - 🤝 **Open to** — internships, freelance work, and open-source collaboration
 - ⚡ **Fun fact** — my first reaction to any repetitive task is "I should automate this"
 
+## 🎯 What I do
+
+- Build accessible, responsive interfaces with React and modern JavaScript
+- Connect frontends to REST APIs, databases, and AI-powered services
+- Turn hackathon ideas into deployed demos and documented projects
+- Automate repetitive work with scripts and GitHub Actions
+
 ## 🧰 Tech stack
 
 <div align="center">

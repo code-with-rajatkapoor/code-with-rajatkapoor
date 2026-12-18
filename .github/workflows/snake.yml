@@ -13,9 +13,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
 jobs:
   snake:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Generate the SVGs
         uses: Platane/snk/svg-only@v3

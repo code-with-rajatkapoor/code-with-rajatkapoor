@@ -1,21 +1,24 @@
 # Security Policy
 
-## Supported Versions
-
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
-
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+If you believe you have found a security vulnerability in a project owned by
+Rajat Kapoor, please report it privately by email:
+**kapoorrajat125@gmail.com**
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Please include:
+
+- A clear description of the issue and affected project
+- Steps to reproduce the problem
+- The potential impact
+- Any suggested mitigation
+
+Do not open a public issue for a suspected vulnerability. Please allow a
+reasonable amount of time for a response and for a fix to be prepared before
+disclosing the issue publicly.
+
+## Scope
+
+This policy applies to repositories under
+`code-with-rajatkapoor`, unless an individual repository provides a more
+specific security policy.
