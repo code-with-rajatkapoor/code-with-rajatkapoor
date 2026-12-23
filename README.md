@@ -96,7 +96,19 @@ I'm a full-stack developer and BCA student from **Kanpur, India**, building end-
   </tr>
 </table>
 
+<h3>🕸️ Netrix AI</h3>
+      <p>Network topology visualizer: a React Flow canvas with a FastAPI backend, weighted shortest-path routing, authentication, and rate limiting. Built to explore graph layouts and real-time node/edge data.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>React Flow</code> <code>FastAPI</code></p>
+      <p>
+        <a href="https://github.com/code-with-rajatkapoor/netrix-ai"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="Netrix AI source" /></a>
+      </p>
+
 <p align="center"><sub>Where it started: <a href="https://github.com/code-with-rajatkapoor/calculator">a calculator in C</a> — still my favourite first commit.</sub></p>
+
+## 🤝 Open-source work
+
+- <a href="https://github.com/Manu577228/50-LLD-Problems-Solved/pull/12">PR #12 — Rate Limiter unit tests</a> (open) in <a href="https://github.com/Manu577228/50-LLD-Problems-Solved">Manu577228/50-LLD-Problems-Solved</a>: 8 tests covering window expiry, per-key limits, rejected requests, and concurrency.
+- Studying <a href="https://github.com/Manu577228/50-LLD-Problems-Solved">50 LLD Problems</a> (Java + Python) through a fork and contributing fixes/tests via PRs.
 
 ## 📊 GitHub, in numbers
 
