@@ -57,6 +57,7 @@ I'm a full-stack developer and BCA student from **Kanpur, India**, building end-
     <td width="50%" valign="top">
       <h3>🛡️ <a href="https://scamguard-omega.vercel.app">ScamGuard</a></h3>
       <p>AI phishing &amp; scam detector with a pattern-based threat analysis engine. Paste a suspicious message or URL and get a risk score, the warning signs, and what to do next.</p>
+      <p align="center"><img src="assets/scamguard.png" alt="ScamGuard app screenshot" width="100%" /></p>
       <p><code>React</code> <code>TypeScript</code> <code>Tailwind</code> <code>Express</code> <code>Supabase</code></p>
       <p>
         <a href="https://scamguard-omega.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=flat-square&logo=vercel&logoColor=black" alt="ScamGuard live demo" /></a>
@@ -66,6 +67,7 @@ I'm a full-stack developer and BCA student from **Kanpur, India**, building end-
     <td width="50%" valign="top">
       <h3>📺 <a href="https://campus-dash-tv.onrender.com/">CampusDash TV</a></h3>
       <p>AI-powered Fire OS student dashboard for the living-room screen: spatial TV-remote navigation, focus tools, and voice assistance.</p>
+      <p align="center"><img src="assets/campus-dash-tv.png" alt="CampusDash TV dashboard screenshot" width="100%" /></p>
       <p><code>Express</code> <code>Node.js</code> <code>Web Speech API</code> <code>Web Audio</code> <code>Hackathon</code></p>
       <p>
         <a href="https://campus-dash-tv.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=flat-square&logo=render&logoColor=black" alt="CampusDash TV live demo" /></a>
@@ -78,6 +80,7 @@ I'm a full-stack developer and BCA student from **Kanpur, India**, building end-
     <td width="50%" valign="top">
       <h3>🏛️ <a href="https://code-with-rajatkapoor.github.io/municipal-corporation/">Municipal Portal</a></h3>
       <p>Full-stack municipal corporation portal with role-based access for citizens and officers, real-time complaint registration, and a persistent Express + SQLite backend. Built with Team Code Debuggers.</p>
+      <p align="center"><img src="assets/municipal-portal.png" alt="Municipal Corporation portal screenshot" width="100%" /></p>
       <p><code>JavaScript</code> <code>Express</code> <code>SQLite</code> <code>Civic tech</code></p>
       <p>
         <a href="https://code-with-rajatkapoor.github.io/municipal-corporation/"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=flat-square&logo=githubpages&logoColor=black" alt="Municipal Portal live demo" /></a>
@@ -87,6 +90,7 @@ I'm a full-stack developer and BCA student from **Kanpur, India**, building end-
     <td width="50%" valign="top">
       <h3>💼 <a href="https://rajatkapoor-portfolio.netlify.app">Portfolio</a></h3>
       <p>My corner of the web: case studies for every project above, plus the résumé in a readable form. Hand-built, no framework, no build step.</p>
+      <p align="center"><img src="assets/portfolio.png" alt="Portfolio website screenshot" width="100%" /></p>
       <p><code>HTML</code> <code>CSS</code> <code>Vanilla JS</code> <code>Netlify</code></p>
       <p>
         <a href="https://rajatkapoor-portfolio.netlify.app"><img src="https://img.shields.io/badge/Visit-00D4FF?style=flat-square&logo=netlify&logoColor=black" alt="Portfolio site" /></a>
