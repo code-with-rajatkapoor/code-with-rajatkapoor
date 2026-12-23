@@ -101,11 +101,11 @@ I'm a full-stack developer and BCA student from **Kanpur, India**, building end-
 </table>
 
 <h3>🕸️ Netrix AI</h3>
-      <p>Network topology visualizer: a React Flow canvas with a FastAPI backend, weighted shortest-path routing, authentication, and rate limiting. Built to explore graph layouts and real-time node/edge data.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>React Flow</code> <code>FastAPI</code></p>
-      <p>
-        <a href="https://github.com/code-with-rajatkapoor/netrix-ai"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="Netrix AI source" /></a>
-      </p>
+<p>Network topology visualizer: a React Flow canvas with a FastAPI backend, weighted shortest-path routing, authentication, and rate limiting. Built to explore graph layouts and real-time node/edge data.</p>
+<p><code>React</code> <code>TypeScript</code> <code>React Flow</code> <code>FastAPI</code></p>
+<p>
+  <a href="https://github.com/code-with-rajatkapoor/netrix-ai"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="Netrix AI source" /></a>
+</p>
 
 <p align="center"><sub>Where it started: <a href="https://github.com/code-with-rajatkapoor/calculator">a calculator in C</a> — still my favourite first commit.</sub></p>
 
