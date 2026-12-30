@@ -10,7 +10,7 @@
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=code-with-rajatkapoor&style=for-the-badge&color=6C63FF&label=Profile+Views" alt="Profile views" />
-  <a href="https://github.com/code-with-rajatkapoor?tab=repositories"><img src="https://img.shields.io/badge/Repositories-13-8B5CF6?style=for-the-badge&logo=github" alt="Repositories" /></a>
+  <a href="https://github.com/code-with-rajatkapoor?tab=repositories"><img src="https://img.shields.io/badge/Original_Repositories-9-8B5CF6?style=for-the-badge&logo=github" alt="Original repositories" /></a>
   <a href="https://github.com/code-with-rajatkapoor?tab=followers"><img src="https://img.shields.io/github/followers/code-with-rajatkapoor?style=for-the-badge&color=00D4FF&label=Followers" alt="GitHub followers" /></a>
 </p>
 
@@ -46,20 +46,6 @@ I'm a full-stack developer and BCA student in **Kanpur, India**. I build practic
       <p><a href="https://github.com/code-with-rajatkapoor/agentguard"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="AgentGuard source" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/code-with-rajatkapoor/gographctx">GoGraphCtx</a></h3>
-      <p>A single-binary, zero-dependency code graph indexer and confidence-aware MCP server for AI coding agents across Go, Python, TypeScript, JavaScript, Rust, and Java.</p>
-      <p><code>Go</code> <code>MCP</code> <code>Code analysis</code> <code>AI tooling</code></p>
-      <p><a href="https://github.com/code-with-rajatkapoor/gographctx"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="GoGraphCtx source" /></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://devfabric.vercel.app">DevFabric</a></h3>
-      <p>An AI-powered developer tools platform for code understanding, bug detection, test starting points, and community-driven open-source contribution.</p>
-      <p><code>React</code> <code>Python</code> <code>FastAPI</code> <code>Rust</code></p>
-      <p><a href="https://devfabric.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=flat-square&logo=vercel&logoColor=black" alt="DevFabric live demo" /></a> <a href="https://github.com/code-with-rajatkapoor/devfabric"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="DevFabric source" /></a></p>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/code-with-rajatkapoor/netrix-ai">Netrix AI</a></h3>
       <p>A network topology visualizer with React Flow, weighted shortest-path routing, authentication, and a FastAPI backend for graph and real-time data exploration.</p>
       <p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>React Flow</code></p>
@@ -68,30 +54,30 @@ I'm a full-stack developer and BCA student in **Kanpur, India**. I build practic
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://meridionlabs.github.io/NodeFlow/">NodeFlow</a></h3>
-      <p>A browser-first system design learning platform with concept labs, architecture canvases, live metrics, failure injection, capacity calculators, and JSON case studies.</p>
-      <p><code>JavaScript</code> <code>System design</code> <code>Simulation</code></p>
-      <p><a href="https://meridionlabs.github.io/NodeFlow/"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=flat-square&logo=githubpages&logoColor=black" alt="NodeFlow live demo" /></a> <a href="https://github.com/code-with-rajatkapoor/NodeFlow"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="NodeFlow source" /></a></p>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://scamguard-omega.vercel.app">ScamGuard</a></h3>
       <p>An AI-assisted phishing and scam detector that analyzes suspicious messages and URLs and presents risk signals and remediation guidance.</p>
       <p><code>TypeScript</code> <code>Threat analysis</code> <code>Security</code></p>
       <p><a href="https://scamguard-omega.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=flat-square&logo=vercel&logoColor=black" alt="ScamGuard live demo" /></a> <a href="https://github.com/code-with-rajatkapoor/scamguard"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="ScamGuard source" /></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://campus-dash-tv.onrender.com/">CampusDash TV</a></h3>
       <p>An AI-powered Fire OS student dashboard with spatial TV navigation, focus tools, voice assistance, and accessibility-oriented interaction.</p>
       <p><code>JavaScript</code> <code>Express</code> <code>Web Speech API</code> <code>Hackathon</code></p>
       <p><a href="https://campus-dash-tv.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=flat-square&logo=render&logoColor=black" alt="CampusDash TV live demo" /></a> <a href="https://github.com/code-with-rajatkapoor/campus-dash-tv"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="CampusDash TV source" /></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://code-with-rajatkapoor.github.io/municipal-corporation/">Municipal Corporation Portal</a></h3>
       <p>A role-based civic portal for citizens and officers with complaint registration, real-time workflows, and an Express and SQLite backend.</p>
       <p><code>JavaScript</code> <code>Express</code> <code>SQLite</code> <code>Civic tech</code></p>
       <p><a href="https://code-with-rajatkapoor.github.io/municipal-corporation/"><img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=flat-square&logo=githubpages&logoColor=black" alt="Municipal Portal live demo" /></a> <a href="https://github.com/code-with-rajatkapoor/municipal-corporation"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="Municipal Portal source" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://code-with-rajatkapoor.github.io/portfolio/">Portfolio</a></h3>
+      <p>A personal portfolio and project showcase published with GitHub Pages.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>GitHub Pages</code></p>
+      <p><a href="https://code-with-rajatkapoor.github.io/portfolio/"><img src="https://img.shields.io/badge/Live_Site-00D4FF?style=flat-square&logo=githubpages&logoColor=black" alt="Portfolio live site" /></a> <a href="https://github.com/code-with-rajatkapoor/portfolio"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github" alt="Portfolio source" /></a></p>
     </td>
   </tr>
 </table>
@@ -99,9 +85,7 @@ I'm a full-stack developer and BCA student in **Kanpur, India**. I build practic
 ## Learning in public
 
 - [Java Training Codes](https://github.com/code-with-rajatkapoor/java-training-codes) — Core Java exercises, OOP implementations, and daily lab assignments
-- [50 LLD Problems Solved](https://github.com/code-with-rajatkapoor/50-LLD-Problems-Solved) — Low-level design implementations in Java and Python
 - [First PR Radar](https://github.com/code-with-rajatkapoor/First-PR-Radar) — A project focused on discovering beginner-friendly pull requests
-- [Portfolio](https://code-with-rajatkapoor.github.io/portfolio/) — Personal portfolio and project showcase
 
 ## GitHub activity
 
