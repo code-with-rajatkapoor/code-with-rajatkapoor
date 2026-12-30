@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="846" height="200" viewBox="0 0 846 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="50%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#080B12"/>
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="846" height="200" fill="url(#heroGrad)"/>
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#101827" stroke-width="1"/>
+  </pattern>
+  <rect width="846" height="200" fill="url(#grid)" opacity="0.15"/>
+  <!-- Cyan accent glow -->
+  <rect x="0" y="0" width="846" height="6" fill="#00D9FF" opacity="0.6"/>
+  <rect x="0" y="194" width="846" height="6" fill="#6366F1" opacity="0.4"/>
+  <!-- RK monogram -->
+  <text x="423" y="110" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="900" fill="#F1F5F9" text-anchor="middle" letter-spacing="-4">RK</text>
+  <!-- Subtitle -->
+  <text x="423" y="145" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#94A3B8" text-anchor="middle" letter-spacing="2">Midnight Cyber Developer</text>
+  <!-- Bottom accent line -->
+  <line x1="300" y1="185" x2="546" y2="185" stroke="#00D9FF" stroke-width="1.5" opacity="0.3"/>
+</svg>

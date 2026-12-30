@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <circle cx="14" cy="14" r="12" fill="#080B12" stroke="#00D9FF" stroke-width="2"/>
+  <circle cx="14" cy="14" r="12" fill="none" stroke="url(#avatarGrad)" stroke-width="2" stroke-dasharray="40 40"/>
+  <text x="14" y="19" font-family="'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">RK</text>
+</svg>
