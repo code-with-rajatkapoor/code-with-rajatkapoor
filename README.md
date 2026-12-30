@@ -28,7 +28,7 @@ Software Development · Cybersecurity · Artificial Intelligence · Mathematics 
 
 I build practical software with a security-first mindset. As a BCA student, I balance academic foundations in Java and C with real-world projects that solve concrete problems—phishing detection, AI agent safety, municipal services, and student dashboards.
 
-I understand **Java, C, Git, and GitHub** deeply. I've **applied React, TypeScript, Node.js, Express, FastAPI, and Python** through hands-on project work. I'm actively **learning Go, Tree-sitter, graph algorithms, and discrete-event simulation**.
+I understand **Java, C, Git, and GitHub** deeply. I've **applied React, TypeScript, Node.js, Express, FastAPI, and Python** through hands-on project work.
 
 Some projects were built with substantial AI assistance. I'm transparent about my current level and focus on what I understand and what I've shipped.
 
@@ -36,9 +36,9 @@ Some projects were built with substantial AI assistance. I'm transparent about m
 
 ## Core Competencies
 
-| **Core Skills (Deep Understanding)** | **Project Experience (Applied)** | **Currently Learning** |
+| **Core Skills (Deep Understanding)** | **Project Experience (Applied)** | **Tech Stack (All Projects)** |
 |---|---|---|
-| Java · C · Git & GitHub · SQLite | React · TypeScript · Node.js · Express · FastAPI · Python | Go · Tree-sitter · Graph algorithms · MCP protocol · Discrete-event simulation |
+| Java · C · Git & GitHub · SQLite | React · TypeScript · Node.js · Express · FastAPI · Python | React · TypeScript · JavaScript · Python · Node.js · Express · FastAPI · SQLite · PostgreSQL · JWT · Tesseract.js · React Flow · NetworkX · Pydantic · Uvicorn · Vite · Recharts · Web Speech API · Web Audio API |
 
 ---
 
@@ -74,12 +74,6 @@ AI phishing & scam detector — rule-based threat engine with optional Gemini ve
 | **Live Demo** | [scamguard-omega.vercel.app](https://scamguard-omega.vercel.app) |
 | **Source** | [GitHub](https://github.com/code-with-rajatkapoor/scamguard) |
 
-<div align="center">
-<a href="https://scamguard-omega.vercel.app">
-<img src="https://raw.githubusercontent.com/code-with-rajatkapoor/code-with-rajatkapoor/main/assets/scamguard.png" alt="ScamGuard Screenshot" width="400" style="max-width: 100%; border-radius: 6px; border: 1px solid #1E293B;" />
-</a>
-</div>
-
 ### AgentGuard
 Runtime firewall for AI agents — evaluates proposed tool calls before execution, applies allow/deny/approval policies, records decisions in a forensic JSONL log.
 
@@ -99,12 +93,6 @@ Civic complaint & service portal — role-based complaint registration, tracking
 | **Source** | [GitHub](https://github.com/code-with-rajatkapoor/municipal-corporation) |
 | **Team** | Code Debuggers (4 members) |
 
-<div align="center">
-<a href="https://code-with-rajatkapoor.github.io/municipal-corporation/">
-<img src="https://raw.githubusercontent.com/code-with-rajatkapoor/code-with-rajatkapoor/main/assets/municipal-portal.png" alt="Municipal Portal Screenshot" width="400" style="max-width: 100%; border-radius: 6px; border: 1px solid #1E293B;" />
-</a>
-</div>
-
 ### CampusDash TV
 Student dashboard for Fire TV & desktop — remote-friendly navigation, attendance/exam trackers, C programming flashcards, Pomodoro timer with procedural rain audio, voice controls, 4 display themes.
 
@@ -114,12 +102,6 @@ Student dashboard for Fire TV & desktop — remote-friendly navigation, attendan
 | **Live Demo** | [campus-dash-tv.onrender.com](https://campus-dash-tv.onrender.com) |
 | **Source** | [GitHub](https://github.com/code-with-rajatkapoor/campus-dash-tv) |
 
-<div align="center">
-<a href="https://campus-dash-tv.onrender.com">
-<img src="https://raw.githubusercontent.com/code-with-rajatkapoor/code-with-rajatkapoor/main/assets/campus-dash-tv.png" alt="CampusDash TV Screenshot" width="400" style="max-width: 100%; border-radius: 6px; border: 1px solid #1E293B;" />
-</a>
-</div>
-
 ### Java Training Codes
 Core Java & OOP practice — daily lab assignments covering object-oriented programming implementations, data structures, and algorithms.
 
@@ -127,22 +109,6 @@ Core Java & OOP practice — daily lab assignments covering object-oriented prog
 |---|---|
 | **Stack** | Java |
 | **Source** | [GitHub](https://github.com/code-with-rajatkapoor/java-training-codes) |
-
----
-
-## SWoC27 Contributions
-
-Seven PRs across three organizations during Social Winter of Code 2027:
-
-| Repository | Issue | PR | Focus |
-|---|---|---|---|
-| `roshankumar0036singh/gographctx` | #80 | [#113](https://github.com/roshankumar0036singh/gographctx/pull/113) | `--quiet` CLI |
-| `roshankumar0036singh/gographctx` | #88 | [#111](https://github.com/roshankumar0036singh/gographctx/pull/111) | Community docs |
-| `roshankumar0036singh/gographctx` | #86 | [#112](https://github.com/roshankumar0036singh/gographctx/pull/112) | Resolver tests |
-| `MeridionLabs/NodeFlow` | #29 | [#34](https://github.com/MeridionLabs/NodeFlow/pull/34) | PRNG + tests |
-| `MeridionLabs/NodeFlow` | #27 | [#33](https://github.com/MeridionLabs/NodeFlow/pull/33) | Sim-math docs |
-| `MeridionLabs/NodeFlow` | #26 | [#32](https://github.com/MeridionLabs/NodeFlow/pull/32) | Glossary |
-| `deepikagandla7456/devfabric` | #125 | [#144](https://github.com/deepikagandla7456/devfabric/pull/144) | `local_only` option |
 
 ---
 
