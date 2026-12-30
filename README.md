@@ -24,14 +24,14 @@ I build practical web products, developer tools, and security-focused applicatio
       <h3><a href="https://github.com/code-with-rajatkapoor/agentguard">AgentGuard</a></h3>
       <p>A runtime firewall for AI agents. It scores proposed tool calls before execution, applies allow/deny/approval policies, flags suspicious activity, and records decisions for review.</p>
       <p><code>Python</code> <code>Security</code> <code>Policy engine</code></p>
-      <p><a href="https://github.com/code-with-rajatkapoor/agentguard">View source →</a></p>
+      <p><a href="https://github.com/code-with-rajatkapoor/agentguard">View source →</a> · <a href="https://github.com/code-with-rajatkapoor/agentguard/actions/workflows/tests.yml"><img src="https://github.com/code-with-rajatkapoor/agentguard/actions/workflows/tests.yml/badge.svg?branch=main" alt="AgentGuard tests" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/code-with-rajatkapoor/scamguard">ScamGuard</a></h3>
       <p>A phishing and scam detector with a rule-based analysis engine, risk signals, and optional AI verdicts. Includes screenshot and QR scanning features.</p>
       <p><img src="https://raw.githubusercontent.com/code-with-rajatkapoor/code-with-rajatkapoor/main/assets/scamguard.png" width="100%" alt="ScamGuard interface screenshot" /></p>
       <p><code>React</code> <code>TypeScript</code> <code>Security</code></p>
-      <p><a href="https://scamguard-omega.vercel.app">Live demo</a> · <a href="https://github.com/code-with-rajatkapoor/scamguard">Source</a></p>
+      <p><a href="https://scamguard-omega.vercel.app">Live demo</a> · <a href="https://github.com/code-with-rajatkapoor/scamguard">Source</a> · <a href="https://github.com/code-with-rajatkapoor/scamguard/actions/workflows/ci.yml"><img src="https://github.com/code-with-rajatkapoor/scamguard/actions/workflows/ci.yml/badge.svg?branch=main" alt="ScamGuard CI" /></a></p>
     </td>
   </tr>
   <tr>
@@ -55,7 +55,7 @@ I build practical web products, developer tools, and security-focused applicatio
       <p>A student dashboard designed for Fire TV, with remote-friendly navigation, voice controls, study tools, and academic trackers.</p>
       <p><img src="https://raw.githubusercontent.com/code-with-rajatkapoor/code-with-rajatkapoor/main/assets/campus-dash-tv.png" width="100%" alt="CampusDash TV screenshot" /></p>
       <p><code>JavaScript</code> <code>Node.js</code> <code>Express</code> <code>Web APIs</code></p>
-      <p><a href="https://campus-dash-tv.onrender.com/">Live demo</a> · <a href="https://github.com/code-with-rajatkapoor/campus-dash-tv">Source</a></p>
+      <p><a href="https://campus-dash-tv.onrender.com/">Live demo</a> · <a href="https://github.com/code-with-rajatkapoor/campus-dash-tv">Source</a> · <a href="https://github.com/code-with-rajatkapoor/campus-dash-tv/actions/workflows/ci.yml"><img src="https://github.com/code-with-rajatkapoor/campus-dash-tv/actions/workflows/ci.yml/badge.svg?branch=main" alt="CampusDash CI" /></a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://code-with-rajatkapoor.github.io/portfolio/">Portfolio</a></h3>
